@@ -16,3 +16,9 @@ sh template.sh
 or
 in power shell
 bash template.sh
+
+# packages install
+
+'''
+pip install -r requirements.txt
+'''
